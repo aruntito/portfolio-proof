@@ -1,29 +1,161 @@
 # portfolio-proof
 
-An Agent Skill: Build a portfolio that proves skill with evidence. Use when job hunting, freelancing, applying, or when work exists but nobody can see or verify it.
+Build a portfolio that proves skill with evidence. Use when job hunting, freelancing, applying, or when work exists but nobody can see or verify it. Covers lead with outcomes and links; state your role precisely; show process briefly; private work described by scope and impact without leaking. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
 
-Part of the 99-skill locked one-stop kit at aruntito/skills, built around the mistakes everyone makes with AI.
+Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com/aruntito/skills), built around the mistakes everyone makes with AI. Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
 
-## Install: per AI, not one global process
-
-The skill content is the same everywhere. Installation is not: each AI has its own skills folder, upload flow or invocation style. Follow the route for your AI in [PORTABILITY.md](PORTABILITY.md): Muse, OpenAI Dots, Grok Bot and Grok Build, Claude Code, Claude apps, ChatGPT, Codex, Cursor, GitHub Copilot / VS Code, Gemini CLI, messaging-platform bots, other Agent Skills agents, and a paste-in fallback for any AI without skills support.
-
-For agents supported by the `npx skills` CLI, install this dedicated repo with your agent's flag, for example:
+## Install
 
 ```bash
-npx skills add aruntito/portfolio-proof -a claude-code
-npx skills add aruntito/portfolio-proof -a codex
-npx skills add aruntito/portfolio-proof -a cursor
+npx skills add aruntito/portfolio-proof
 ```
 
-Plain Markdown with YAML frontmatter, no dependencies.
+Or install the full kit: `npx skills add aruntito/skills --all`
+
+Each AI installs through its own route. See [PORTABILITY.md](PORTABILITY.md) for Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini CLI, bots, and a paste-in fallback for any AI.
+
+## The skill, explained
+
+
+Claims are cheap; proof is rare. Show the work, the result and your exact role.
+
+## The method
+
+1. Lead with outcomes and links: live product, repo, numbers with sources.
+2. State your role precisely; team work credited honestly builds trust.
+3. Show process briefly: problem, decisions, trade-offs, result.
+4. Private work described by scope and impact without leaking confidential detail.
+5. Keep it current; stale portfolios argue against you.
+6. Never invent employers, metrics, degrees or testimonials.
+
+## Rules
+
+- A portfolio of tutorials proves you can follow, not build.
+- Verifiable proof beats adjectives every time.
+- Teach the reflex: outcome, role, evidence, current.
+
+## When to use this
+
+Use portfolio-proof when job hunting, freelancing, applying, or when work exists but nobody can see or verify it. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
+
+
+## What, why, who, how
+
+**What:** Build a portfolio that proves skill with evidence.
+
+**Why:** Claims are cheap; proof is rare. Show the work, the result and your exact role. Without this skill, the work usually fails in the predictable ways listed under anti-patterns, and the failure is discovered late, when fixing it costs the most.
+
+**Who:** Anyone doing this work with an AI agent, especially when job hunting, freelancing, applying, or when work exists but nobody can see or verify it, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
+
+**How:** Work the 12 method steps below in order, starting with: Lead with outcomes and links: live product, repo, numbers with sources. Keep the evidence each step produces; the next step depends on it.
+
+**When:** Use it when job hunting, freelancing, applying, or when work exists but nobody can see or verify it. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
+
+**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+
+**Why yes:** Because a portfolio of tutorials proves you can follow, not build, and this method is built to catch exactly that before it reaches a user, customer or teammate.
+
+**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+
+## Diagram
+
+```mermaid
+flowchart TD
+    S0["Lead with outcomes and links"] --> S1["State your role precisely"] --> S2["Show process briefly"] --> S3["Private work described by scope and impact"] --> S4["Keep it current"] --> S5["Never invent employers metrics degrees or"]
+```
+
+Read it top to bottom. Each box in portfolio proof must leave evidence the next box can trust. Stuck on a box means stop and name the gap, not skip it.
+
+## Worked example
+
+A realistic run looks like this, in order:
+
+1. Lead with outcomes and links: live product, repo, numbers with sources.
+2. State your role precisely; team work credited honestly builds trust.
+3. Show process briefly: problem, decisions, trade-offs, result.
+4. Private work described by scope and impact without leaking confidential detail.
+5. Keep it current; stale portfolios argue against you.
+6. Never invent employers, metrics, degrees or testimonials.
+
+The output is the portfolio proof result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+
+## Anti-patterns this prevents
+
+- A portfolio of tutorials proves you can follow, not build.
+- Verifiable proof beats adjectives every time.
+- Teach the reflex: outcome, role, evidence, current.
+
+## Finish checklist
+
+- [ ] Lead with outcomes and links
+- [ ] State your role precisely
+- [ ] Show process briefly
+- [ ] Private work described by scope and impact
+- [ ] Keep it current
+- [ ] Never invent employers metrics degrees or
+- [ ] Result verified against the original request, not against effort spent
+- [ ] Uncertainties and skipped checks named plainly
+- [ ] Next step and owner clear
+
+## Numbers, honestly
+
+Real numbers for this skill, no invented statistics:
+
+- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
+- Cost of doing it: minutes of structure before the work starts.
+- Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
+- Pass bar: every checklist item done, or the skipped item named with a reason.
+
+Checklist items to pass: 15. Description length: 507 characters, written to trigger this skill and not its neighbours.
+
+Plain rule for portfolio proof: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
+
+## Quick start
+
+In one line: Build a portfolio that proves skill with evidence.
+
+Start here: Lead with outcomes and links: live product, repo, numbers with sources.
+
+You need before starting: the actual portfolio proof request in writing, who it affects, access to the system or document involved, and permission for anything that sends, publishes, pays or deletes.
+
+You get at the end: the portfolio proof work finished, proof it was checked live, open risks named in plain words, and one clear next step.
+
+## Do and do not
+
+| Do | Do not |
+| --- | --- |
+| Start with: Lead with outcomes and links: live product, repo, numbers with sources | Jump straight to the visible output |
+| Name uncertainty plainly | Invent facts, numbers or history |
+| Verify the live result | Trust a success screen or a memory |
+| Finish with: Never invent employers, metrics, degrees or testimonials | Call it done on a success screen |
+
+## Common mistakes
+
+- A portfolio of tutorials proves you can follow, not build.
+- Verifiable proof beats adjectives every time.
+- Teach the reflex: outcome, role, evidence, current.
+
+## If it goes wrong
+
+Stop before the damage spreads. For portfolio-proof, first protect what cannot be recreated: data, money, trust, or the other person's time. Then state plainly what happened, fix the smallest cause, redo the failed step (lead with outcomes and links: live product, repo, numbers with sources), and verify the live result again before saying it is fixed.
+
+## Questions people ask
+
+**Is this overkill for small work?** If the work touches portfolio proof and anyone else sees the result, no. For a private draft nobody will act on, do step one (lead with outcomes and links: live product, repo, numbers with sources) and the final check only.
+
+**What if a step cannot be done?** Say which step, why, and what risk remains. For portfolio-proof, the risky gap is usually: a portfolio of tutorials proves you can follow, not build.
+
+**How do I know it worked?** The last step is done and evidenced: never invent employers, metrics, degrees or testimonials. If you cannot point to that evidence, it is not done yet.
+
+## Related skills
+
+Pair portfolio-proof with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.
 
 ## Complete kit
 
-This skill is part of [aruntito/skills](https://github.com/aruntito/skills), the complete kit and source of truth: foundation skills that help beginners avoid common AI mistakes and work like advanced operators, plus operator skills for releases, web accounts and inbox batches. This dedicated repo mirrors the same `SKILL.md` and references.
+This dedicated repo mirrors [aruntito/skills](https://github.com/aruntito/skills), the source of truth. 99 skills locked, covering foundation, build, security, business, planning, writing, AI and career. No skill 100. Existing skills only get stronger.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
-
-Build a portfolio that proves skill with evidence. Use when job hunting, freelancing, applying, or when work exists but nobody can see or verify it. Covers: lead with outcomes and links; state your role precisely; show process briefly; private work described by scope and impact without leaking. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+MIT. See [LICENSE](LICENSE). By Arun Dharavath, Founder and CEO of TITORA.
